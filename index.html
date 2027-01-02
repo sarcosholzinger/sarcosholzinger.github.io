@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <title>Sandra Arcos-Holzinger</title>
-<meta name="description" content="Sandra Arcos-Holzinger — engineer and machine learning researcher. Speech and signal processing, robustness in ML.">
+<meta name="description" content="Sandra Arcos-Holzinger — engineer and machine learning researcher. Speech and signal processing, multimodal representations, robustness in ML.">
+<link rel="icon" href="assets/owl-brand.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -65,7 +66,7 @@ p{color:var(--ink-soft)}a{color:var(--accent);text-decoration:none}a:hover{text-
 .pub:last-child{border-bottom:none}
 .pub-year{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:0.72rem;color:var(--ink-faint);flex-shrink:0;width:56px;padding-top:4px}
 .pub h3{font-size:1rem;line-height:1.35;color:var(--ink);margin-bottom:5px}
-.authors{font-size:0.85rem;margin-bottom:3px}.authors .me{color:#5BC0B8;font-weight:600}
+.authors{font-size:0.85rem;margin-bottom:3px}.authors .me{color:var(--accent);font-weight:600}
 .venue{font-size:0.82rem;color:var(--ink-faint)}
 .pub-links{margin-top:7px}.pub-links a{font-size:0.82rem;margin-right:14px;display:inline-flex;align-items:center;gap:5px}
 .arxiv-logo{height:0.95em;width:1.98em;vertical-align:-0.12em}
@@ -74,6 +75,7 @@ p{color:var(--ink-soft)}a{color:var(--accent);text-decoration:none}a:hover{text-
 .project-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .badge{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:0.6rem;letter-spacing:0.08em;text-transform:uppercase;background:var(--accent-soft);color:var(--accent);padding:3px 8px;border-radius:4px}
 .project p{font-size:0.94rem}
+.project-fig{width:500px;max-width:100%;border:1px solid var(--line);border-radius:16px;display:block;margin:16px auto 6px}
 .figure{position:relative;margin:16px auto 6px;border-radius:10px;max-width:560px;aspect-ratio:16/8;display:flex;align-items:center;justify-content:center;background:var(--panel);border:1px solid var(--line);overflow:hidden}
 .figure img{width:100%;height:100%;object-fit:contain;display:block;background:var(--panel);-webkit-mask-image:radial-gradient(115% 115% at 50% 50%, #000 72%, transparent 100%);mask-image:radial-gradient(115% 115% at 50% 50%, #000 72%, transparent 100%)}
 .figure::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:10px;box-shadow:inset 0 0 26px 8px var(--panel)}
@@ -126,26 +128,26 @@ footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;font-si
     <div class="project">
       <div class="project-head"><h2>LayerScope</h2><span class="badge">NeurIPS 2026 Workshop</span></div>
       <p>A label-free layerwise framework for characterizing video and multimodal learned representations.</p>
-      <img src="assets/layerscope-fig1.png" alt="LayerScope Figure 1 — framework for layerwise characterization of video and multimodal learned representations" style="width:500px;max-width:100%;border:1px solid var(--line);border-radius:16px;position:static;overflow:hidden;display:block;margin:16px auto 6px">
+      <img class="project-fig" src="assets/layerscope-fig1.png" alt="LayerScope Figure 1 — framework for layerwise characterization of video and multimodal learned representations">
       <p class="collab"><strong>Authors:</strong> <span class="me">S. Arcos-Holzinger</span>, D. Chakraborty, R. Mocharla, W. Walden, A. Yates, R. Kriz, S. M. Erfani, J. Bailey, V. M. Patel, S. Khudanpur</p>
       <p class="project-links"><a href="https://github.com/FicusHub/layerscope" target="_blank" rel="noopener" style="margin-right:14px"><svg class="repo-logo" role="img" aria-label="GitHub"><use href="#icon-github"/></svg>github.com/FicusHub/layerscope &rarr;</a><a href="https://arxiv.org/abs/2609.28086" target="_blank" rel="noopener"><svg class="arxiv-logo" role="img" aria-label="arXiv"><use href="#icon-arxiv"/></svg>arXiv:2609.28086 &rarr;</a></p>
     </div>
     <div class="project">
       <div class="project-head"><h2>GRIDS - anomaly detection in speech representations</h2><span class="badge">Interspeech 2026</span></div>
       <p>Dimensionality-aware anomaly detection in learned representations of self-supervised speech models.</p>
-      <img src="assets/grids-fig1.png" alt="GRIDS Figure 1 — experimental pipeline: layerwise LID analysis of self-supervised speech models" style="width:500px;border:1px solid var(--line);border-radius:16px;position:static;overflow:hidden;display:block;margin:16px auto 6px">
+      <img class="project-fig" src="assets/grids-fig1.png" alt="GRIDS Figure 1 — experimental pipeline: layerwise LID analysis of self-supervised speech models">
       <p class="collab"><strong>Authors:</strong> <span class="me">S. Arcos-Holzinger</span>, S. M. Erfani, J. Bailey, S. Khudanpur</p>
       <p class="project-links"><a href="https://www.isca-archive.org/interspeech_2026/arcosholzinger26_interspeech.html" target="_blank" rel="noopener"><svg class="repo-logo" aria-hidden="true"><use href="#icon-paper"/></svg>ISCA Archive &rarr;</a></p>
     </div>
     <div class="project">
-      <h2>Alignment-aware speech retrieval</h2>
+      <div class="project-head"><h2>Alignment-aware speech retrieval (ALI-CLAP)</h2><span class="badge">ECIR 2026 Workshop</span></div>
       <p>Late-interaction retrieval for lexically faithful matching between speech and text.</p>
       <p class="collab"><strong>Authors:</strong> D. Chakraborty, <span class="me">S. Arcos-Holzinger</span></p>
-    </div>
+      <p class="project-links"><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ay6Yii8AAAAJ&citation_for_view=ay6Yii8AAAAJ:zYLM7Y9cAGgC" target="_blank" rel="noopener"><svg class="scholar-logo" role="img" aria-label="Google Scholar"><use href="#icon-scholar"/></svg>Google Scholar &rarr;</a></p>
     </div>
   </div>
   <div class="panel" id="publications">
-    <div class="section-head"><p class="eyebrow" style="font-weight:700;font-size:17px">Publications</p></div>
+    <div class="section-head"><p class="eyebrow" style="font-weight:700;font-size:17px">Selected Publications</p></div>
     <p class="project-links" style="margin-top:-8px;margin-bottom:20px;font-size:0.85rem"><a href="https://scholar.google.com/citations?user=ay6Yii8AAAAJ&hl=en" target="_blank" rel="noopener"><svg class="scholar-logo" role="img" aria-label="Google Scholar"><use href="#icon-scholar"/></svg>Full list on Google Scholar &rarr;</a></p>
     <div class="pub"><div class="pub-year">2027</div><div>
       <h3>Encoder-Free Multimodal LLMs Learn Implicit Encoders</h3>
@@ -165,7 +167,8 @@ footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;font-si
     <div class="pub"><div class="pub-year">2026</div><div>
       <h3>Towards Alignment-Aware Late Interaction for Lexically Faithful Speech Retrieval</h3>
       <p class="authors">D. Chakraborty, <span class="me">S. Arcos-Holzinger</span></p>
-      <p class="venue">ECIR 2026, Late Interaction Workshop (LIR)</p></div></div>
+      <p class="venue">ECIR 2026, Late Interaction Workshop (LIR)</p>
+      <div class="pub-links"><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ay6Yii8AAAAJ&citation_for_view=ay6Yii8AAAAJ:zYLM7Y9cAGgC" target="_blank" rel="noopener"><svg class="scholar-logo" role="img" aria-label="Google Scholar"><use href="#icon-scholar"/></svg>Google Scholar &rarr;</a></div></div></div>
     <div class="pub"><div class="pub-year">2025</div><div>
       <h3>Relative Transfer Matrix-Based Binaural Signal Denoising of Head-Mounted Microphone Array Recordings</h3>
       <p class="authors">M. Kumar, A. Bastine, L. Birnie, <span class="me">S. Arcos-Holzinger</span>, P. N. Samarasinghe, T. Abhayapala</p>
@@ -174,18 +177,9 @@ footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;font-si
       <h3>Speech Denoising in Multi-Noise Source Environments Using Multiple Microphone Devices via Relative Transfer Matrix</h3>
       <p class="authors">M. Kumar, L. Birnie, T. Abhayapala, <span class="me">S. Arcos-Holzinger</span>, A. Bastine, P. N. Samarasinghe</p>
       <p class="venue">EUSIPCO 2024, 281–285</p></div></div>
-    <div class="collab-list">
-      <h3>Collaborators</h3>
-      <ul>
-        <li><a href="https://scholar.google.com/citations?user=Jq9ocx4AAAAJ&hl=en" target="_blank" rel="noopener">S. M. Erfani</a>, <a href="https://scholar.google.com/citations?user=ujsYC98AAAAJ&hl=en" target="_blank" rel="noopener">J. Bailey</a> — University of Melbourne &amp; Monash University</li>
-        <li><a href="https://scholar.google.com/citations?user=K-BdgNwAAAAJ&hl=en" target="_blank" rel="noopener">S. Khudanpur</a> — Johns Hopkins University, CLSP</li>
-        <li><a href="https://scholar.google.com/citations?user=NGbSyckAAAAJ&hl=en" target="_blank" rel="noopener">D. Chakraborty</a> — Johns Hopkins University, HLTCOE</li>
-        <li><a href="https://www.researchgate.net/scientific-contributions/Manish-Kumar-2221029480" target="_blank" rel="noopener">M. Kumar</a>, <a href="https://scholar.google.com/citations?user=infl2E8AAAAJ&hl=en" target="_blank" rel="noopener">L. Birnie</a>, <a href="https://scholar.google.com/citations?user=ClDkEk8AAAAJ&hl=en" target="_blank" rel="noopener">A. Bastine</a>, <a href="https://scholar.google.com/citations?user=C6sG-4QAAAAJ&hl=en" target="_blank" rel="noopener">P. N. Samarasinghe</a>, <a href="https://scholar.google.com/citations?user=rZLtenIAAAAJ&hl=en" target="_blank" rel="noopener">T. Abhayapala</a> — Australian National University</li>
-      </ul>
-    </div>
   </div>
   <div class="panel" id="experience">
-    <div class="section-head"><p class="eyebrow" style="font-weight:700;color:#5BC0B8;font-size:17px">Experience</p></div>
+    <div class="section-head"><p class="eyebrow" style="font-weight:700;font-size:17px">Experience</p></div>
     <div class="xp">
       <div class="xp-head"><div class="xp-org">University of Melbourne | Johns Hopkins University</div><div class="xp-date">2025 – present</div></div>
       <div class="xp-roles">PhD Candidate &amp; Visiting Doctoral Researcher at CLSP</div>
@@ -196,7 +190,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;font-si
       <div class="xp-roles">Honorary Lecturer &amp; Researcher · Research Collaborator &amp; Mentor</div>
       <div class="xp-meta"><strong>Collaborators:</strong> <a href="https://scholar.google.com/citations?user=rZLtenIAAAAJ&hl=en" target="_blank" rel="noopener">Thushara Abhayapala</a>, <a href="https://scholar.google.com/citations?user=C6sG-4QAAAAJ&hl=en" target="_blank" rel="noopener">Prasanga Samarasinghe</a>, <a href="https://www.researchgate.net/scientific-contributions/Manish-Kumar-2221029480" target="_blank" rel="noopener">Manish Kumar</a>, <a href="https://scholar.google.com/citations?user=infl2E8AAAAJ&hl=en" target="_blank" rel="noopener">Lachlan Birnie</a></div>
       <div class="xp-tags"><span class="xp-tag">signal processing</span><span class="xp-tag">audio processing</span><span class="xp-tag">microphone arrays</span><span class="xp-tag">denoising</span></div></div>
-    <div class="section-head" style="margin-top:44px"><h1 style="font-size:18px;color:#5BC0B8;font-weight:700;text-decoration:none">Previous Roles</h1></div>
+    <div class="section-head" style="margin-top:44px"><p class="eyebrow" style="font-weight:700;font-size:17px">Previous Roles</p></div>
     <div class="xp">
       <div class="xp-head"><div class="xp-org">APS Australia</div><div class="xp-date">2021 – 2025</div></div>
       <div class="xp-roles">Technical Lead &amp; Senior Machine Learning Engineer</div>
@@ -219,21 +213,19 @@ footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;font-si
         <a class="icon-link" href="https://www.linkedin.com/in/siah/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true"><use href="#icon-linkedin"/></svg></a>
         <a class="icon-link" href="https://x.com/sah_ficus" target="_blank" rel="noopener" aria-label="X" title="X"><svg aria-hidden="true"><use href="#icon-x"/></svg></a>
       </div>
-      <p class="role" style="font-weight:400;color:#5BC0B8">PhD Candidate, University of Melbourne (FEIT)<br>Doctoral Researcher, Johns Hopkins University (CLSP)<br>Engineer, 7+ years industry experience</p>
+      <p class="role" style="font-weight:400;color:var(--accent)">PhD Candidate, University of Melbourne (FEIT)<br>Visiting Doctoral Researcher, Johns Hopkins University (CLSP)<br>Engineer, 7+ years industry experience</p>
       <div class="focus-item"><h3>Speech &amp; signal processing</h3><p>Denoising, microphone-array methods, and self-supervised speech representations.</p></div>
-      <div class="focus-item"><h3>Robustness in ML</h3><p>Reliability, anomaly detection, cross-modal interaction, information retrieval and ASR.</p></div>
+      <div class="focus-item"><h3>Robustness &amp; multimodal ML</h3><p>Representation learning, reliability, anomaly detection, cross-modal retrieval, and ASR.</p></div>
       <div class="focus"></div>
     </section>
-    <div class="about-body">
-    </div>
     <hr style="border:none;border-top:1px solid var(--line);margin:8px 0 0">
     <div class="section-head" style="margin-top:44px"><p class="eyebrow" style="font-weight:700">Highlights</p></div>
     <div class="news-item"><div class="news-when">Jan 2027</div><p><a href="https://arxiv.org/abs/2610.24239" target="_blank" rel="noopener">Encoder-Free Multimodal LLMs Learn Implicit Encoders</a>, a paper co-authored with the <a href="https://www.clsp.jhu.edu/omnimodal-encoders/" target="_blank" rel="noopener">Omnimodal Encoders</a> team led by <a href="https://scholar.google.com/citations?user=C0kDOzcAAAAJ&hl=en" target="_blank" rel="noopener">David Harwath</a> during <a href="https://www.clsp.jhu.edu/the-12th-frederick-jelinek-memorial-summer-workshop-on-speech-and-language-technology/" target="_blank" rel="noopener">JSALT 2026</a>, has been accepted to ICLR 2027.</p></div>
-    <div class="news-item"><div class="news-when">Dec 2026</div><p>Presented our paper at NeurIPS 2026 during the <a href="https://neurips.cc/virtual/2026/loc/paris/163015" target="_blank" rel="noopener">Neural Artifacts workshop</a> in Paris, France. <a href="https://arxiv.org/abs/2609.28086" target="_blank" rel="noopener">LAYERSCOPE</a>, a label-free layerwise framework for characterizing video and multimodal representations.</p></div>
+    <div class="news-item"><div class="news-when">Dec 2026</div><p>Presented our paper at NeurIPS 2026 during the <a href="https://neurips.cc/virtual/2026/loc/paris/163015" target="_blank" rel="noopener">Neural Artifacts workshop</a> in Paris, France. <a href="https://arxiv.org/abs/2609.28086" target="_blank" rel="noopener">LayerScope</a>, a label-free layerwise framework for characterizing video and multimodal representations.</p></div>
     <div class="news-item"><div class="news-when">Sep 2026</div><p>Presented <a href="https://www.isca-archive.org/interspeech_2026/arcosholzinger26_interspeech.html" target="_blank" rel="noopener">GRIDS</a> at Interspeech 2026 (Long Track) in Sydney, Australia.</p></div>
     <div class="news-item"><div class="news-when">Summer 2026</div><p>Participated in both <a href="https://www.clsp.jhu.edu/the-12th-frederick-jelinek-memorial-summer-workshop-on-speech-and-language-technology/" target="_blank" rel="noopener">JSALT 2026</a> and <a href="https://hltcoe.jhu.edu/research/scale/scale-2026/" target="_blank" rel="noopener">SCALE 2026</a> summer workshops at Johns Hopkins University, working on multimodal representation learning, retrieval, and cross-modal interaction.</p></div>
-    <div class="news-item"><div class="news-when">March 2026</div><p><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ay6Yii8AAAAJ&citation_for_view=ay6Yii8AAAAJ:zYLM7Y9cAGgC" target="_blank" rel="noopener">ALI-CLAP</a> paper accepted at the Late Interaction Workshop (LIR) @ECIR 2026.</p></div>
-    <div class="news-item"><div class="news-when">March 2025</div><p>Returned to academia as a PhD candidate at the University of Melbourne, and a Doctoral Researcher at Johns Hopkins University, CLSP.</p></div>
+    <div class="news-item"><div class="news-when">Mar 2026</div><p><a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ay6Yii8AAAAJ&citation_for_view=ay6Yii8AAAAJ:zYLM7Y9cAGgC" target="_blank" rel="noopener">ALI-CLAP</a> paper accepted at the Late Interaction Workshop (LIR) @ECIR 2026.</p></div>
+    <div class="news-item"><div class="news-when">Mar 2025</div><p>Returned to academia as a PhD candidate at the University of Melbourne, and a Doctoral Researcher at Johns Hopkins University, CLSP.</p></div>
     <div class="flower-strip" aria-hidden="true"><img src="assets/flowers.jpg" alt="" style="opacity:0.7;border-radius:5px"></div>
   </div>
 </main>
